@@ -44,4 +44,4 @@ The dashboard selection happens on the device. It controls which screen a user s
 
 ## Author
 
-Chaitanya Vishe
+Dhruv Nakhawa
