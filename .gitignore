@@ -1,0 +1,27 @@
+# Firebase configuration
+app/google-services.json
+
+# Android / Gradle
+.gradle/
+build/
+*/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio
+.idea/
+*.iml
+
+# Kotlin / Java
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.keystore
+*.jks
